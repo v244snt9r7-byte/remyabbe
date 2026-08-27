@@ -1,4 +1,4 @@
-# remyabbe.com — site vitrine Rémy Abbé
+# remyabbe.fr — site vitrine Rémy Abbé
 
 Site statique, une seule page. Aucune dépendance, aucun build.
 
